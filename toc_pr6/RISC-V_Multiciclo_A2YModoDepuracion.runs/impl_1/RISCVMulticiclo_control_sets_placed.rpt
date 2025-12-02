@@ -1,0 +1,119 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Mon Dec  1 15:23:42 2025
+| Host         : DESKTOP-A1L3LOM running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file RISCVMulticiclo_control_sets_placed.rpt
+| Design       : RISCVMulticiclo
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    41 |
+|    Minimum number of control sets                        |    41 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    18 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    41 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    39 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               4 |            1 |
+| No           | Yes                   | No                     |              20 |            5 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |            1254 |          549 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------------+---------------------------------------------------------+------------------+------------------+----------------+--------------+
+|         Clock Signal         |                      Enable Signal                      | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------------------+---------------------------------------------------------+------------------+------------------+----------------+--------------+
+|  divisor_reloj/inst/clk_out1 |                                                         | rst_IBUF         |                1 |              4 |         4.00 |
+|  divisor_reloj/inst/clk_out1 | UC/FSM_onehot_currentState[12]_i_1_n_0                  | rst_IBUF         |                5 |             13 |         2.60 |
+|  clk_IBUF                    |                                                         | rst_IBUF         |                5 |             20 |         4.00 |
+|  divisor_reloj/inst/clk_out1 | eliminadorRebotesModo/count[0]_i_1_n_0                  | rst_IBUF         |                6 |             23 |         3.83 |
+|  divisor_reloj/inst/clk_out1 | eliminadorRebotesModo/FSM_onehot_currentState_reg[0][0] | rst_IBUF         |               18 |             32 |         1.78 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/E[0]                                          | rst_IBUF         |               13 |             32 |         2.46 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_0[0]                             | rst_IBUF         |               18 |             32 |         1.78 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_10[0]                            | rst_IBUF         |               19 |             32 |         1.68 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_1[0]                             | rst_IBUF         |               11 |             32 |         2.91 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_4[0]                             | rst_IBUF         |               13 |             32 |         2.46 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_13[0]                            | rst_IBUF         |               10 |             32 |         3.20 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_8[0]                             | rst_IBUF         |               17 |             32 |         1.88 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_3[0]                             | rst_IBUF         |               19 |             32 |         1.68 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_7[0]                             | rst_IBUF         |               15 |             32 |         2.13 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_2[0]                             | rst_IBUF         |               19 |             32 |         1.68 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_5[0]                             | rst_IBUF         |               10 |             32 |         3.20 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_9[0]                             | rst_IBUF         |               19 |             32 |         1.68 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[10]_6[0]                             | rst_IBUF         |               12 |             32 |         2.67 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_10[0]                             | rst_IBUF         |               18 |             32 |         1.78 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_8[0]                              | rst_IBUF         |               14 |             32 |         2.29 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_6[0]                              | rst_IBUF         |               17 |             32 |         1.88 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_9[0]                              | rst_IBUF         |               12 |             32 |         2.67 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[8]_4[0]                              | rst_IBUF         |                9 |             32 |         3.56 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[7]_0[0]                              | rst_IBUF         |                8 |             32 |         4.00 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_0[0]                              | rst_IBUF         |               12 |             32 |         2.67 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[7]_1[0]                              | rst_IBUF         |               11 |             32 |         2.91 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_1[0]                              | rst_IBUF         |               19 |             32 |         1.68 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_11[0]                             | rst_IBUF         |               16 |             32 |         2.00 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[8]_3[0]                              | rst_IBUF         |               21 |             32 |         1.52 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_2[0]                              | rst_IBUF         |               13 |             32 |         2.46 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_5[0]                              | rst_IBUF         |               14 |             32 |         2.29 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_7[0]                              | rst_IBUF         |               16 |             32 |         2.00 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[9]_12[0]                             | rst_IBUF         |               10 |             32 |         3.20 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[8]_0[0]                              | rst_IBUF         |               13 |             32 |         2.46 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[8]_1[0]                              | rst_IBUF         |               13 |             32 |         2.46 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[8]_2[0]                              | rst_IBUF         |               18 |             32 |         1.78 |
+|  divisor_reloj/inst/clk_out1 | UC/Q[4]                                                 | rst_IBUF         |                7 |             32 |         4.57 |
+|  divisor_reloj/inst/clk_out1 | UC/FSM_onehot_currentState_reg[10]_4[0]                 | rst_IBUF         |               16 |             32 |         2.00 |
+|  divisor_reloj/inst/clk_out1 | RD/reg_IR/dout_reg[7]_2[0]                              | rst_IBUF         |               18 |             32 |         1.78 |
+|  divisor_reloj/inst/clk_out1 | UC/Q[1]                                                 | rst_IBUF         |                8 |             34 |         4.25 |
+|  divisor_reloj/inst/clk_out1 | UC/Q[2]                                                 | rst_IBUF         |               22 |             64 |         2.91 |
++------------------------------+---------------------------------------------------------+------------------+------------------+----------------+--------------+
+
+
